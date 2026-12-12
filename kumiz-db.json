@@ -1,0 +1,613 @@
+{
+  "settings": {
+    "pin": "123456",
+    "ownerName": "Owner KUMIZ",
+    "businessName": "KUMIZ Enterprise",
+    "branch1Name": "Cabang 1 (Pusat)",
+    "branch2Name": "Cabang 2 (Timur)",
+    "letterHead": {
+      "companyName": "KUMIZ FINANCE & ENTERPRISE",
+      "subtitle": "Laporan Keuangan Pribadi & Operasional Bisnis Terpadu",
+      "address": "Jl. Merdeka Raya No. 88, Indonesia",
+      "phone": "0812-3456-7890",
+      "email": "finance@kumiz.id",
+      "city": "Jakarta",
+      "signerName": "Owner KUMIZ",
+      "signerTitle": "Pemilik Usaha & Pengelola Keuangan"
+    }
+  },
+  "categories": [
+    {
+      "id": "cat-inc-1",
+      "name": "Gaji & Honor",
+      "type": "income",
+      "icon": "💼",
+      "color": "#10b981",
+      "budgetLimit": 0
+    },
+    {
+      "id": "cat-inc-2",
+      "name": "Omset Penjualan",
+      "type": "income",
+      "icon": "🏪",
+      "color": "#059669",
+      "budgetLimit": 0
+    },
+    {
+      "id": "cat-inc-3",
+      "name": "Dividen & Investasi",
+      "type": "income",
+      "icon": "📈",
+      "color": "#0d9488",
+      "budgetLimit": 0
+    },
+    {
+      "id": "cat-inc-4",
+      "name": "Pemasukan Lainnya",
+      "type": "income",
+      "icon": "✨",
+      "color": "#14b8a6",
+      "budgetLimit": 0
+    },
+    {
+      "id": "cat-exp-1",
+      "name": "Makan & Minum",
+      "type": "expense",
+      "icon": "🍜",
+      "color": "#f59e0b",
+      "budgetLimit": 2500000
+    },
+    {
+      "id": "cat-exp-2",
+      "name": "Belanja Bahan & HPP",
+      "type": "expense",
+      "icon": "📦",
+      "color": "#ef4444",
+      "budgetLimit": 12000000
+    },
+    {
+      "id": "cat-exp-3",
+      "name": "Operasional Cabang",
+      "type": "expense",
+      "icon": "⚡",
+      "color": "#8b5cf6",
+      "budgetLimit": 5000000
+    },
+    {
+      "id": "cat-exp-4",
+      "name": "Transportasi & BBM",
+      "type": "expense",
+      "icon": "🛵",
+      "color": "#3b82f6",
+      "budgetLimit": 1200000
+    },
+    {
+      "id": "cat-exp-5",
+      "name": "Packaging & Box",
+      "type": "expense",
+      "icon": "🎁",
+      "color": "#ec4899",
+      "budgetLimit": 3000000
+    },
+    {
+      "id": "cat-exp-6",
+      "name": "Tagihan & Utilitas",
+      "type": "expense",
+      "icon": "🧾",
+      "color": "#6366f1",
+      "budgetLimit": 2000000
+    },
+    {
+      "id": "cat-exp-7",
+      "name": "Gaya Hidup & Pribadi",
+      "type": "expense",
+      "icon": "🛍️",
+      "color": "#f97316",
+      "budgetLimit": 1500000
+    }
+  ],
+  "transactions": [],
+  "goals": [
+    {
+      "id": "goal-1",
+      "name": "Dana Darurat Pribadi (6 Bulan)",
+      "targetAmount": 50000000,
+      "currentAmount": 32500000,
+      "targetDate": "2027-06-10",
+      "category": "Keamanan Finansial",
+      "notes": "Disimpan di RDPU cair instan",
+      "history": [
+        {
+          "id": "gh-1",
+          "date": "2026-12-02",
+          "amount": 5000000,
+          "note": "Setoran rutin awal bulan"
+        },
+        {
+          "id": "gh-2",
+          "date": "2026-12-10",
+          "amount": 2500000,
+          "note": "Sisihan gaji"
+        }
+      ]
+    },
+    {
+      "id": "goal-2",
+      "name": "Ekspansi Cabang ke-3 & Mesin Baru",
+      "targetAmount": 80000000,
+      "currentAmount": 28000000,
+      "targetDate": "2027-09-08",
+      "category": "Ekspansi Bisnis",
+      "notes": "Target buka Q3 tahun depan",
+      "history": [
+        {
+          "id": "gh-3",
+          "date": "2026-12-07",
+          "amount": 4000000,
+          "note": "Profit sharing cabang"
+        }
+      ]
+    },
+    {
+      "id": "goal-3",
+      "name": "Liburan Keluarga Akhir Tahun",
+      "targetAmount": 15000000,
+      "currentAmount": 11250000,
+      "targetDate": "2027-01-26",
+      "category": "Gaya Hidup",
+      "notes": "Tiket & akomodasi",
+      "history": [
+        {
+          "id": "gh-4",
+          "date": "2026-12-11",
+          "amount": 1250000,
+          "note": "Tambahan dana liburan"
+        }
+      ]
+    }
+  ],
+  "investments": [
+    {
+      "id": "inv-1",
+      "name": "Reksa Dana Pasar Uang (RDPU)",
+      "assetType": "Reksa Dana",
+      "platform": "Bibit",
+      "buyValue": 25000000,
+      "currentValue": 26850000,
+      "units": 18500,
+      "purchaseDate": "2026-08-14",
+      "notes": "Imbal hasil stabil ~5.8%/tahun"
+    },
+    {
+      "id": "inv-2",
+      "name": "Saham BBCA (Bank Central Asia)",
+      "assetType": "Saham",
+      "platform": "Stockbit",
+      "buyValue": 18000000,
+      "currentValue": 20400000,
+      "units": 2000,
+      "purchaseDate": "2026-09-13",
+      "notes": "Blue chip jangka panjang"
+    },
+    {
+      "id": "inv-3",
+      "name": "Emas Antam Digital",
+      "assetType": "Emas",
+      "platform": "Pegadaian Digital",
+      "buyValue": 12000000,
+      "currentValue": 13650000,
+      "units": 9.5,
+      "purchaseDate": "2026-07-15",
+      "notes": "Lindung nilai inflasi (gram)"
+    },
+    {
+      "id": "inv-4",
+      "name": "Bitcoin (BTC)",
+      "assetType": "Crypto",
+      "platform": "Pintu",
+      "buyValue": 6000000,
+      "currentValue": 7450000,
+      "units": 0.0048,
+      "purchaseDate": "2026-10-13",
+      "notes": "Alokasi aset risiko tinggi maks 10%"
+    }
+  ],
+  "branchReports": [
+    {
+      "date": "2026-12-12",
+      "branch": "cabang1",
+      "omsetCash": 900000,
+      "omsetNonCash": 800000,
+      "hppCost": 1000000,
+      "operationalExpense": 200000,
+      "picName": "irmq",
+      "status": "Sudah Setor",
+      "notes": "",
+      "id": "branchReports-1797071131299-mrm9"
+    },
+    {
+      "date": "2026-12-12",
+      "branch": "cabang1",
+      "omsetCash": 500000,
+      "omsetNonCash": 500000,
+      "hppCost": 75000,
+      "operationalExpense": 200000,
+      "picName": "Irma",
+      "status": "Sudah Setor",
+      "notes": "",
+      "id": "branchReports-1797070876183-muqj"
+    },
+    {
+      "id": "br-1",
+      "date": "2026-12-12",
+      "branch": "cabang1",
+      "omsetCash": 2150000,
+      "omsetNonCash": 2700000,
+      "hppCost": 1940000,
+      "operationalExpense": 420000,
+      "picName": "Rina (Kepala Shift)",
+      "status": "Sudah Setor",
+      "notes": "Stok box aman, perlu restock saus besok"
+    },
+    {
+      "id": "br-2",
+      "date": "2026-12-12",
+      "branch": "cabang2",
+      "omsetCash": 1320000,
+      "omsetNonCash": 2100000,
+      "hppCost": 1380000,
+      "operationalExpense": 310000,
+      "picName": "Dimas (Supervisor)",
+      "status": "Belum Setor",
+      "notes": "Menunggu rekap QRIS malam"
+    },
+    {
+      "id": "br-3",
+      "date": "2026-12-11",
+      "branch": "cabang1",
+      "omsetCash": 1980000,
+      "omsetNonCash": 2450000,
+      "hppCost": 1790000,
+      "operationalExpense": 380000,
+      "picName": "Rina (Kepala Shift)",
+      "status": "Sudah Setor",
+      "notes": "Operasional normal"
+    },
+    {
+      "id": "br-4",
+      "date": "2026-12-11",
+      "branch": "cabang2",
+      "omsetCash": 1450000,
+      "omsetNonCash": 1920000,
+      "hppCost": 1350000,
+      "operationalExpense": 290000,
+      "picName": "Dimas (Supervisor)",
+      "status": "Sudah Setor",
+      "notes": "Promo bundling laris"
+    },
+    {
+      "id": "br-5",
+      "date": "2026-12-10",
+      "branch": "cabang1",
+      "omsetCash": 2250000,
+      "omsetNonCash": 2600000,
+      "hppCost": 1920000,
+      "operationalExpense": 410000,
+      "picName": "Rina (Kepala Shift)",
+      "status": "Sudah Setor",
+      "notes": "Normal"
+    },
+    {
+      "id": "br-6",
+      "date": "2026-12-10",
+      "branch": "cabang2",
+      "omsetCash": 1600000,
+      "omsetNonCash": 1850000,
+      "hppCost": 1410000,
+      "operationalExpense": 350000,
+      "picName": "Dimas (Supervisor)",
+      "status": "Sudah Setor",
+      "notes": "Normal"
+    }
+  ],
+  "hppProducts": [
+    {
+      "id": "hpp-1",
+      "name": "Paket Signature Box A",
+      "sku": "KMZ-001",
+      "unit": "Porsi/Box",
+      "sellingPrice": 32000,
+      "monthlySalesEst": 950,
+      "items": [
+        {
+          "name": "Bahan Baku Utama",
+          "cost": 9200,
+          "qty": 1
+        },
+        {
+          "name": "Bumbu & Saus",
+          "cost": 1800,
+          "qty": 1
+        },
+        {
+          "name": "Box Kemasan Custom",
+          "cost": 1450,
+          "qty": 1
+        },
+        {
+          "name": "Stiker & Sendok/Tisu",
+          "cost": 650,
+          "qty": 1
+        }
+      ],
+      "notes": "Produk terlaris di Cabang 1 & 2"
+    },
+    {
+      "id": "hpp-2",
+      "name": "Paket Hemat Duo B",
+      "sku": "KMZ-002",
+      "unit": "Porsi/Box",
+      "sellingPrice": 48000,
+      "monthlySalesEst": 520,
+      "items": [
+        {
+          "name": "Bahan Baku Utama (x2)",
+          "cost": 17500,
+          "qty": 1
+        },
+        {
+          "name": "Box Kemasan Besar",
+          "cost": 2200,
+          "qty": 1
+        },
+        {
+          "name": "Minuman Kemasan (x2)",
+          "cost": 4000,
+          "qty": 1
+        },
+        {
+          "name": "Kantong Paper Bag",
+          "cost": 1100,
+          "qty": 1
+        }
+      ],
+      "notes": "Cocok untuk pesanan online/takeaway"
+    },
+    {
+      "id": "hpp-3",
+      "name": "Minuman Specialty Cup",
+      "sku": "KMZ-003",
+      "unit": "Cup",
+      "sellingPrice": 18000,
+      "monthlySalesEst": 1100,
+      "items": [
+        {
+          "name": "Sirup & Bubuk Premium",
+          "cost": 3400,
+          "qty": 1
+        },
+        {
+          "name": "Susu & Es Batu",
+          "cost": 2300,
+          "qty": 1
+        },
+        {
+          "name": "Cup + Lid + Sedotan",
+          "cost": 1100,
+          "qty": 1
+        }
+      ],
+      "notes": "Margin tinggi, cepat saji"
+    }
+  ],
+  "procurementTimeline": [
+    {
+      "itemName": "Box ukuran M",
+      "category": "Packaging / Box",
+      "vendor": "",
+      "qty": 200,
+      "unit": "pcs",
+      "estimatedCost": 400000,
+      "dailyUsage": 50,
+      "currentStock": 200,
+      "orderDate": "2026-12-12",
+      "targetArrivalDate": "2026-12-12",
+      "status": "Direncanakan",
+      "priority": "Sedang",
+      "notes": "",
+      "id": "procurementTimeline-1797072533250-4k8j"
+    },
+    {
+      "id": "proc-1",
+      "itemName": "Box Kemasan Custom Logo KUMIZ (Ukuran M)",
+      "category": "Packaging / Box",
+      "vendor": "CV Kemasan Jaya",
+      "qty": 2000,
+      "unit": "pcs",
+      "estimatedCost": 2900000,
+      "dailyUsage": 110,
+      "currentStock": 420,
+      "orderDate": "2026-12-12",
+      "targetArrivalDate": "2026-12-16",
+      "status": "Dipesan",
+      "priority": "Tinggi",
+      "notes": "Stok tinggal 3-4 hari lagi, harus datang tepat waktu"
+    },
+    {
+      "id": "proc-2",
+      "itemName": "Stiker Segel & Label Barcode",
+      "category": "Packaging / Box",
+      "vendor": "Percetakan Kilat",
+      "qty": 3000,
+      "unit": "pcs",
+      "estimatedCost": 650000,
+      "dailyUsage": 120,
+      "currentStock": 900,
+      "orderDate": "2026-12-14",
+      "targetArrivalDate": "2026-12-19",
+      "status": "Direncanakan",
+      "priority": "Sedang",
+      "notes": "Order bersamaan cetak brosur promo"
+    },
+    {
+      "id": "proc-3",
+      "itemName": "Bahan Baku Kering & Saus Primer",
+      "category": "Bahan Baku",
+      "vendor": "Distributor Sumber Makmur",
+      "qty": 150,
+      "unit": "kg",
+      "estimatedCost": 4800000,
+      "dailyUsage": 12,
+      "currentStock": 85,
+      "orderDate": "2026-12-11",
+      "targetArrivalDate": "2026-12-14",
+      "status": "Direncanakan",
+      "priority": "Tinggi",
+      "notes": "Pembagian 60% Cabang 1, 40% Cabang 2"
+    },
+    {
+      "id": "proc-4",
+      "itemName": "Cup 16oz + Lid Sealer",
+      "category": "Packaging / Box",
+      "vendor": "Plastik Nusantara",
+      "qty": 2500,
+      "unit": "pcs",
+      "estimatedCost": 1750000,
+      "dailyUsage": 80,
+      "currentStock": 1200,
+      "orderDate": "2026-12-19",
+      "targetArrivalDate": "2026-12-24",
+      "status": "Direncanakan",
+      "priority": "Rendah",
+      "notes": "Stok masih aman ±15 hari"
+    }
+  ],
+  "dailyShopping": [
+    {
+      "date": "2026-12-12",
+      "itemName": "keju spready",
+      "qty": 1,
+      "unit": "pcs",
+      "estimatedPrice": 0,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "",
+      "id": "dailyShopping-1797072605094-w4fw"
+    },
+    {
+      "date": "2026-12-12",
+      "itemName": "ubi cilembu",
+      "qty": 1,
+      "unit": "pcs",
+      "estimatedPrice": 0,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "",
+      "id": "dailyShopping-1797072600189-igpt"
+    },
+    {
+      "date": "2026-12-12",
+      "itemName": "jagung",
+      "qty": 1,
+      "unit": "pcs",
+      "estimatedPrice": 0,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "",
+      "id": "dailyShopping-1797072587356-x02p"
+    },
+    {
+      "date": "2026-12-12",
+      "itemName": "pisang",
+      "qty": 1,
+      "unit": "pcs",
+      "estimatedPrice": 0,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "",
+      "id": "dailyShopping-1797072584427-r9li"
+    },
+    {
+      "date": "2026-12-12",
+      "itemName": "ubi ungu",
+      "qty": 1,
+      "unit": "pcs",
+      "estimatedPrice": 0,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "",
+      "id": "dailyShopping-1797072575401-j4o6"
+    },
+    {
+      "date": "2026-12-12",
+      "itemName": "ubi kuning",
+      "qty": 1,
+      "unit": "pcs",
+      "estimatedPrice": 0,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "",
+      "id": "dailyShopping-1797072570940-2nwo"
+    },
+    {
+      "id": "ds-2",
+      "date": "2026-12-12",
+      "itemName": "Sayur & Bahan Segar Harian",
+      "qty": 1,
+      "unit": "paket",
+      "estimatedPrice": 320000,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": true,
+      "branch": "cabang1",
+      "syncedToExpense": false,
+      "notes": "Pasar induk pagi"
+    },
+    {
+      "id": "ds-3",
+      "date": "2026-12-12",
+      "itemName": "Gas Elpiji 12kg & Plastik Kresek",
+      "qty": 2,
+      "unit": "tabung/pack",
+      "estimatedPrice": 410000,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": true,
+      "branch": "cabang2",
+      "syncedToExpense": false,
+      "notes": "Ambil sebelum jam 15.00"
+    },
+    {
+      "id": "ds-4",
+      "date": "2026-12-12",
+      "itemName": "Kertas Struk Thermal 58mm",
+      "qty": 10,
+      "unit": "roll",
+      "estimatedPrice": 55000,
+      "actualPrice": 0,
+      "isBought": false,
+      "isRecurring": false,
+      "branch": "cabang2",
+      "syncedToExpense": false,
+      "notes": "Untuk mesin kasir Cabang 2"
+    }
+  ]
+}
